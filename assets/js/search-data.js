@@ -3,8 +3,8 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "about",
+    id: "nav-junwen-miao",
+    title: "Junwen Miao",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
@@ -21,11 +21,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-undergraduate-student-majors-in-software-engineering-tongji-univeristy",
-          title: 'Undergraduate student majors in Software Engineering, Tongji Univeristy.',
+            },},{id: "news-started-undergraduate-studies-in-software-engineering-at-tongji-university",
+          title: 'Started undergraduate studies in software engineering at Tongji University.',
           description: "",
-          section: "News",},{id: "news-i-will-join-mld-cmu-as-an-incoming-master-student",
-          title: 'I will join MLD@CMU as an incoming Master student.',
+          section: "News",},{id: "news-i-ll-be-joining-cmu-s-m-s-in-machine-learning-program",
+          title: 'I’ll be joining CMU’s M.S. in Machine Learning program.',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
