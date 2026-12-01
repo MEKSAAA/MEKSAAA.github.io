@@ -199,6 +199,8 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  - _pages/cv.md
+  - assets/pdf/junwen_miao_cv.pdf
   - purgecss.config.js
   - README.md
   - readme_preview/
