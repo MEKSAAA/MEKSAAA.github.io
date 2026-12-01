@@ -1,0 +1,14 @@
+longbanana:
+  summary: "An expert-verified benchmark of 90 tasks that tests whether image generators can combine evidence from many reference images while satisfying detailed constraints."
+tau0vla:
+  summary: "A hierarchical robot model that uses execution memory and searches over candidate subtasks with a world model when planning long-horizon manipulation."
+  venue: "Technical report"
+  authors: "Xiaowei Cai, Yunuo Cai, Bingao Chen, Jingxiao Chen, Zhi Chen, Siyuan Feng, Tengyu Hou, Jingshun Huang, Han Jiang, Runkun Ju, Dong Li, Mingxiang Li, Shaowei Li, Xinchen Li, Yifan Li, Yi Liu, Zhongyuan Liu, Jianlan Luo, <strong>Junwen Miao</strong>, Ruiqi Ni, Buqing Nie, Mingjie Pan, Xinlin Ren, Jianheng Song, Jiaxu Wang, Peiqi Wang, Sen Wang, Xiaoyan Wang, Dafeng Wei, Dongming Wu, Pengwei Xie, Pu Yang, Hangjian Ye, Xiangyu Yue, Jinyu Zhang, Qinglin Zhang, Xueyong Zhao, Yue Zhou. (listed alphabetically)"
+miao2026agentiad:
+  summary: "An industrial inspection agent that zooms into suspected defects and retrieves external references and similar examples to check its findings."
+zhang2026clawbench:
+  summary: "A benchmark of 153 everyday workflows on real websites that blocks final submissions to avoid real-world side effects."
+zhang2026rewardharness:
+  summary: "A reward framework for instruction-guided image edits that refines its tools and skills from human preference examples without updating model weights."
+xia2026sportr:
+  summary: "A multi-sport image and video benchmark that tests whether models can apply rules, predict penalties, and ground their reasoning in visual evidence."

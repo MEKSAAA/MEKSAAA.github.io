@@ -1,0 +1,67 @@
+---
+---
+{% assign item = site.data.homepage_papers[entry.key] %}
+{% assign venue = item.venue | default: entry.journal | default: entry.abbr %}
+{% assign title_url = entry.website | default: entry.html %}
+{% if entry.arxiv %}
+  {% assign title_url = entry.arxiv | prepend: 'https://arxiv.org/abs/' %}
+{% endif %}
+<article class="paper" id="{{ entry.key | escape }}">
+  <div class="paper-side">
+    {% if entry.preview %}
+      {% if entry.preview contains '://' %}
+        {% assign thumb = entry.preview %}
+      {% else %}
+        {% assign thumb = entry.preview | prepend: '/assets/img/publication_preview/' | relative_url %}
+      {% endif %}
+      <img class="paper-thumb" src="{{ thumb | escape }}" alt="" loading="lazy" decoding="async">
+    {% endif %}
+  </div>
+  <div class="paper-body">
+    <p class="venue">
+      {{ venue | escape -}}
+      {%- if entry.year -%}
+        <span>{{ entry.year | escape }}</span>
+      {%- endif %}
+    </p>
+    <h3>
+      {% if title_url %}
+        <a href="{{ title_url | escape }}">{{ entry.title | escape }}</a>
+      {% else %}
+        {{ entry.title | escape }}
+      {% endif %}
+    </h3>
+    {% if item.summary %}
+      <p class="paper-tldr">{{ item.summary | escape }}</p>
+    {% endif %}
+    {% if item.authors or entry.author_array %}
+      <details>
+        <summary>Authors</summary>
+        <p>
+          {%- if item.authors -%}
+            {{ item.authors }}
+          {%- else -%}
+            {%- for author in entry.author_array -%}
+              {%- assign name = author.first | append: ' ' | append: author.last | strip -%}
+              {%- assign normalized_name = name | remove: '*' -%}
+              {%- if normalized_name == 'Junwen Miao' -%}
+                <strong>{{ name | escape }}</strong>
+              {%- else -%}
+                {{ name | escape }}
+              {%- endif -%}
+              {%- unless forloop.last %}, {% endunless -%}
+            {%- endfor -%}
+          {%- endif -%}
+        </p>
+      </details>
+    {% endif %}
+    <div class="paper-links">
+      {% if entry.arxiv -%}
+        <a href="https://arxiv.org/abs/{{ entry.arxiv | escape }}">arXiv</a>
+      {%- endif %}
+      {% if entry.website -%}
+        <a href="{{ entry.website | escape }}">Project site</a>
+      {%- endif %}
+    </div>
+  </div>
+</article>

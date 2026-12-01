@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Undergraduate student majors in Software Engineering, Tongji Univeristy.
+Started undergraduate studies in software engineering at Tongji University.

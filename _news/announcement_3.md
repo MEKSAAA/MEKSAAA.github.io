@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I will join MLD@CMU as an incoming Master student.
+I’ll be joining CMU’s M.S. in Machine Learning program.
